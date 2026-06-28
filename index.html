@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Brownie Bunch — Premium handmade brownies crafted with Belgian chocolate. Order classic, loaded, and signature brownies plus savoury bites. Indulge more, worry less!">
+    <meta name="keywords" content="Brownie Bunch, brownies, Belgian chocolate, handmade brownies, loaded brownies, order brownies, premium brownies, chocolate brownie delivery">
+    <meta name="author" content="Brownie Bunch">
+    <meta name="theme-color" content="#3C1A0E">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Brownie Bunch — Crafted • Indulged • Repeat">
+    <meta property="og:description" content="Premium handmade brownies crafted with Belgian chocolate. Browse our menu and order via WhatsApp!">
+    <meta property="og:type" content="website">
+
+    <title>Brownie Bunch — Premium Handmade Brownies | Crafted • Indulged • Repeat</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍫</text></svg>">
+</head>
+<body>
+
+    <!-- ===== PAGE LOADER ===== -->
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-logo">
+            <img src="images/bb_logo.png" alt="Brownie Bunch" class="loader-logo-img">
+        </div>
+        <div class="loader-text">Loading Goodness...</div>
+    </div>
+
+    <!-- ===== GLOBAL ANIMATED BACKGROUND ===== -->
+    <div class="bg-animation" aria-hidden="true">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+        <div class="shape shape-5"></div>
+        <div class="shape shape-6"></div>
+        <div class="particle particle-1"></div>
+        <div class="particle particle-2"></div>
+        <div class="particle particle-3"></div>
+        <div class="particle particle-4"></div>
+        <div class="particle particle-5"></div>
+        <div class="particle particle-6"></div>
+        <div class="particle particle-7"></div>
+        <div class="particle particle-8"></div>
+    </div>
+
+    <!-- ===== HEADER ===== -->
+    <header class="header" id="header">
+        <div class="container">
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <img src="images/bb_logo.png" alt="Brownie Bunch Logo" class="logo-img">
+                </div>
+                <div class="logo-text">
+                    <span class="brand">Brownie Bunch</span>
+                    <span class="tagline">Crafted • Indulged • Repeat</span>
+                </div>
+            </a>
+            <div class="nav-actions">
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+                    🛒
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="hero">
+        <div class="hero-decor">
+            <span>🍫</span>
+            <span>🍪</span>
+            <span>🎂</span>
+            <span>🍫</span>
+            <span>✨</span>
+        </div>
+
+        <div class="hero-content">
+            <!-- HERO LOGO SHOWCASE -->
+            <div class="hero-logo-showcase reveal">
+                <div class="hero-logo-glow"></div>
+                <div class="hero-logo-circle">
+                    <img src="images/bb_logo.png" alt="Brownie Bunch Logo" class="hero-logo-img">
+                </div>
+            </div>
+
+            <div class="hero-badge reveal">
+                <span class="crown">👑</span>
+                Made with Love
+            </div>
+            <p class="hero-motto reveal reveal-delay-1">Indulge More, Worry Less. ♡</p>
+            <h1 class="hero-title reveal reveal-delay-2">
+                Brownie
+                <span class="bunch">Bunch</span>
+            </h1>
+            <p class="hero-tagline reveal reveal-delay-3">Crafted &bull; Indulged &bull; Repeat</p>
+
+            <div class="hero-stars reveal reveal-delay-3">
+                <span class="stars">★★★★★</span>
+                <span class="rating">4.9/5</span>
+            </div>
+            <p class="hero-lovers reveal reveal-delay-3">Loved by <span>1000+</span> Brownie Lovers ♡</p>
+
+            <a href="#menu" class="hero-cta reveal reveal-delay-4">
+                Explore Menu
+                <span class="arrow">→</span>
+            </a>
+        </div>
+
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="line"></div>
+        </div>
+    </section>
+
+    <!-- ===== USP SECTION ===== -->
+    <section class="usp" id="usp">
+        <div class="container">
+            <div class="usp-card reveal">
+                <div class="usp-icon">🍫</div>
+                <h3 class="usp-title">Premium Belgian Chocolate</h3>
+                <p class="usp-desc">Finest quality imported chocolate</p>
+            </div>
+            <div class="usp-card reveal reveal-delay-1">
+                <div class="usp-icon">🧁</div>
+                <h3 class="usp-title">Freshly Made Daily</h3>
+                <p class="usp-desc">Baked fresh every single day</p>
+            </div>
+            <div class="usp-card reveal reveal-delay-2">
+                <div class="usp-icon">❤️</div>
+                <h3 class="usp-title">Handmade with Care</h3>
+                <p class="usp-desc">Each piece crafted by hand</p>
+            </div>
+            <div class="usp-card reveal reveal-delay-3">
+                <div class="usp-icon">✨</div>
+                <h3 class="usp-title">Made to Delight</h3>
+                <p class="usp-desc">Happiness in every bite</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MENU SECTION ===== -->
+    <section class="menu" id="menu">
+
+        <!-- CATEGORY: Brownie Bunch (Regular) -->
+        <div class="menu-category">
+            <div class="section-header reveal">
+                <p class="section-label">Our Classics</p>
+                <h2 class="section-title">Brownie Bunch</h2>
+                <p class="section-subtitle">Premium brownies made with the finest Belgian chocolate</p>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Classic Brownie -->
+                <div class="menu-card reveal" id="card-classic">
+                    <span class="menu-card-badge best-seller">★ Best Seller</span>
+                    <div class="menu-card-image">
+                        <img src="images/classic_brownie.png" alt="Classic Brownie" loading="lazy">
+                        <button class="quick-add" data-id="classic" aria-label="Add Classic Brownie to cart">+</button>
+                    </div>
+                    <div class="menu-card-info">
+                        <h3 class="menu-card-name">Classic Brownie</h3>
+                        <p class="menu-card-desc">Rich, fudgy classic brownie with a perfectly crackly top and gooey center.</p>
+                        <div class="menu-card-footer">
+                            <p class="menu-card-price"><span class="currency">₹</span>70</p>
+                            <button class="add-to-cart-btn" data-id="classic">
+                                <span class="icon">+</span> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dark Chocolate Brownie -->
+                <div class="menu-card reveal reveal-delay-1" id="card-dark-choco">
+                    <span class="menu-card-badge most-ordered">🔥 Most Ordered</span>
+                    <div class="menu-card-image">
+                        <img src="images/dark_chocolate_brownie.png" alt="Dark Chocolate Brownie" loading="lazy">
+                        <button class="quick-add" data-id="dark-choco" aria-label="Add Dark Chocolate Brownie to cart">+</button>
+                    </div>
+                    <div class="menu-card-info">
+                        <h3 class="menu-card-name">Dark Chocolate Brownie</h3>
+                        <p class="menu-card-desc">Intense dark cocoa flavour, extra fudgy with a deep chocolate experience.</p>
+                        <div class="menu-card-footer">
+                            <p class="menu-card-price"><span class="currency">₹</span>70</p>
+                            <button class="add-to-cart-btn" data-id="dark-choco">
+                                <span class="icon">+</span> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- White Chocolate Brownie -->
+                <div class="menu-card reveal reveal-delay-2" id="card-white-choco">
+                    <div class="menu-card-image">
+                        <img src="images/white_chocolate_brownie.png" alt="White Chocolate Brownie" loading="lazy">
+                        <button class="quick-add" data-id="white-choco" aria-label="Add White Chocolate Brownie to cart">+</button>
+                    </div>
+                    <div class="menu-card-info">
+                        <h3 class="menu-card-name">White Chocolate Brownie</h3>
+                        <p class="menu-card-desc">Creamy white chocolate blondie with a buttery, melt-in-your-mouth texture.</p>
+                        <div class="menu-card-footer">
+                            <p class="menu-card-price"><span class="currency">₹</span>80</p>
+                            <button class="add-to-cart-btn" data-id="white-choco">
+                                <span class="icon">+</span> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Triple Chocolate Brownie -->
+                <div class="menu-card reveal reveal-delay-3" id="card-triple-choco">
+                    <div class="menu-card-image">
+                        <img src="images/triple_chocolate_brownie.png" alt="Triple Chocolate Brownie" loading="lazy">
+                        <button class="quick-add" data-id="triple-choco" aria-label="Add Triple Chocolate Brownie to cart">+</button>
+                    </div>
+                    <div class="menu-card-info">
+                        <h3 class="menu-card-name">Triple Chocolate Brownie</h3>
+                        <p class="menu-card-desc">A heavenly trio of dark, milk, and white chocolate swirled into one brownie.</p>
+                        <div class="menu-card-footer">
+                            <p class="menu-card-price"><span class="currency">₹</span>80</p>
+                            <button class="add-to-cart-btn" data-id="triple-choco">
+                                <span class="icon">+</span> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dry Fruit Brownie -->
+                <div class="menu-card reveal" id="card-dryfruit">
+                    <div class="menu-card-image">
+                        <img src="images/dryfruit_brownie.png" alt="Dry Fruit Brownie" loading="lazy">
+                        <button class="quick-add" data-id="dryfruit" aria-label="Add Dry Fruit Brownie to cart">+</button>
+                    </div>
+                    <div class="menu-card-info">
+                        <h3 class="menu-card-name">Dry Fruit Brownie</h3>
+                        <p class="menu-card-desc">Loaded with almonds, cashews, pistachios, and walnuts on a rich chocolate base.</p>
+                        <div class="menu-card-footer">
+                            <p class="menu-card-price"><span class="currency">₹</span>180</p>
+                            <button class="add-to-cart-btn" data-id="dryfruit">
+                                <span class="icon">+</span> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CATEGORY: Premium Loaded Brownies -->
+        <div class="menu-category">
+            <div class="section-header reveal">
+                <p class="section-label">Indulgence Redefined</p>
+                <h2 class="section-title">Premium Loaded Brownies</h2>
+                <p class="section-subtitle">Over-the-top loaded brownies for the ultimate chocolate experience</p>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Kinder Triple Choco Brownie -->
+                <div class="menu-card reveal" id="card-kinder">
+                    <span class="menu-card-badge signature">✦ Signature</span>
+                    <div class="menu-card-image">
+                        <img src="images/kinder_brownie.png" alt="Kinder Triple Choco Brownie" loading="lazy">
+                        <button class="quick-add" data-id="kinder" aria-label="Add Kinder Triple Choco Brownie to cart">+</button>
+                    </div>
+                    <div class="menu-card-info">
+                        <h3 class="menu-card-name">Kinder Triple Choco Brownie</h3>
+                        <p class="menu-card-desc">Topped with Kinder chocolate and Bueno wafer, drizzled with white & milk chocolate.</p>
+                        <div class="menu-card-footer">
+                            <p class="menu-card-price"><span class="currency">₹</span>250</p>
+                            <button class="add-to-cart-btn" data-id="kinder">
+                                <span class="icon">+</span> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Biscoff Loaded Brownie -->
+                <div class="menu-card reveal reveal-delay-1" id="card-biscoff">
+                    <span class="menu-card-badge biscoff-love">🍪 Biscoff Love</span>
+                    <div class="menu-card-image">
+                        <img src="images/biscoff_brownie.png" alt="Biscoff Loaded Brownie" loading="lazy">
+                        <button class="quick-add" data-id="biscoff" aria-label="Add Biscoff Loaded Brownie to cart">+</button>
+                    </div>
+                    <div class="menu-card-info">
+                        <h3 class="menu-card-name">Biscoff Loaded Brownie</h3>
+                        <p class="menu-card-desc">Smothered in Lotus Biscoff spread with crushed cookies and caramel drizzle.</p>
+                        <div class="menu-card-footer">
+                            <p class="menu-card-price"><span class="currency">₹</span>200</p>
+                            <button class="add-to-cart-btn" data-id="biscoff">
+                                <span class="icon">+</span> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Oreo KitKat Brownie -->
+                <div class="menu-card reveal reveal-delay-2" id="card-oreo-kitkat">
+                    <span class="menu-card-badge crowd-fav">⭐ Crowd Favourite</span>
+                    <div class="menu-card-image">
+                        <img src="images/oreo_kitkat_brownie.png" alt="Oreo KitKat Brownie" loading="lazy">
+                        <button class="quick-add" data-id="oreo-kitkat" aria-label="Add Oreo KitKat Brownie to cart">+</button>
+                    </div>
+                    <div class="menu-card-info">
+                        <h3 class="menu-card-name">Oreo KitKat Brownie</h3>
+                        <p class="menu-card-desc">Crushed Oreos and KitKat wafer sticks on a rich brownie base with chocolate sauce.</p>
+                        <div class="menu-card-footer">
+                            <p class="menu-card-price"><span class="currency">₹</span>170</p>
+                            <button class="add-to-cart-btn" data-id="oreo-kitkat">
+                                <span class="icon">+</span> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Loaded Marshmallow Brownie -->
+                <div class="menu-card reveal reveal-delay-3" id="card-marshmallow">
+                    <span class="menu-card-badge sweet-indulgence">💗 Sweet Indulgence</span>
+                    <div class="menu-card-image">
+                        <img src="images/marshmallow_brownie.png" alt="Loaded Marshmallow Brownie" loading="lazy">
+                        <button class="quick-add" data-id="marshmallow" aria-label="Add Loaded Marshmallow Brownie to cart">+</button>
+                    </div>
+                    <div class="menu-card-info">
+                        <h3 class="menu-card-name">Loaded Marshmallow Brownie</h3>
+                        <p class="menu-card-desc">Gooey toasted marshmallows atop a rich chocolate brownie — stretchy and heavenly.</p>
+                        <div class="menu-card-footer">
+                            <p class="menu-card-price"><span class="currency">₹</span>100</p>
+                            <button class="add-to-cart-btn" data-id="marshmallow">
+                                <span class="icon">+</span> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kunafa Deluxe Brownie -->
+                <div class="menu-card reveal" id="card-kunafa">
+                    <span class="menu-card-badge chefs-pick">👨‍🍳 Chef's Pick</span>
+                    <div class="menu-card-image">
+                        <img src="images/kunafa_brownie.png" alt="Kunafa Deluxe Brownie" loading="lazy">
+                        <button class="quick-add" data-id="kunafa" aria-label="Add Kunafa Deluxe Brownie to cart">+</button>
+                    </div>
+                    <div class="menu-card-info">
+                        <h3 class="menu-card-name">Kunafa Deluxe Brownie</h3>
+                        <p class="menu-card-desc">A fusion masterpiece — crispy kunafa pastry over brownie with pistachio and syrup.</p>
+                        <div class="menu-card-footer">
+                            <p class="menu-card-price"><span class="currency">₹</span>200</p>
+                            <button class="add-to-cart-btn" data-id="kunafa">
+                                <span class="icon">+</span> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CATEGORY: Savoury Bites -->
+        <div class="menu-category">
+            <div class="section-header reveal">
+                <p class="section-label">Something Salty</p>
+                <h2 class="section-title">Savoury Bites</h2>
+                <p class="section-subtitle">Crispy, golden, and perfectly seasoned snacks</p>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Plain Fresh Fries -->
+                <div class="menu-card reveal" id="card-plain-fries">
+                    <div class="menu-card-image">
+                        <img src="images/plain_fries.png" alt="Plain Fresh Fries" loading="lazy">
+                        <button class="quick-add" data-id="plain-fries" aria-label="Add Plain Fresh Fries to cart">+</button>
+                    </div>
+                    <div class="menu-card-info">
+                        <h3 class="menu-card-name">Plain Fresh Fries</h3>
+                        <p class="menu-card-desc">Perfectly golden, crispy french fries with just the right amount of salt.</p>
+                        <div class="menu-card-footer">
+                            <p class="menu-card-price"><span class="currency">₹</span>79</p>
+                            <button class="add-to-cart-btn" data-id="plain-fries">
+                                <span class="icon">+</span> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Peri Peri Fresh Fries -->
+                <div class="menu-card reveal reveal-delay-1" id="card-peri-fries">
+                    <div class="menu-card-image">
+                        <img src="images/peri_peri_fries.png" alt="Peri Peri Fresh Fries" loading="lazy">
+                        <button class="quick-add" data-id="peri-fries" aria-label="Add Peri Peri Fresh Fries to cart">+</button>
+                    </div>
+                    <div class="menu-card-info">
+                        <h3 class="menu-card-name">Peri Peri Fresh Fries</h3>
+                        <p class="menu-card-desc">Golden fries tossed in fiery peri peri seasoning — crispy and addictive.</p>
+                        <div class="menu-card-footer">
+                            <p class="menu-card-price"><span class="currency">₹</span>99</p>
+                            <button class="add-to-cart-btn" data-id="peri-fries">
+                                <span class="icon">+</span> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Nuggets -->
+                <div class="menu-card reveal reveal-delay-2" id="card-nuggets">
+                    <div class="menu-card-image">
+                        <img src="images/nuggets.png" alt="Nuggets" loading="lazy">
+                        <button class="quick-add" data-id="nuggets" aria-label="Add Nuggets to cart">+</button>
+                    </div>
+                    <div class="menu-card-info">
+                        <h3 class="menu-card-name">Nuggets</h3>
+                        <p class="menu-card-desc">Juicy chicken nuggets with a golden crispy coating — perfect for dipping.</p>
+                        <div class="menu-card-footer">
+                            <p class="menu-card-price"><span class="currency">₹</span>129</p>
+                            <button class="add-to-cart-btn" data-id="nuggets">
+                                <span class="icon">+</span> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chicken Pop Corn -->
+                <div class="menu-card reveal reveal-delay-3" id="card-popcorn">
+                    <div class="menu-card-image">
+                        <img src="images/chicken_popcorn.png" alt="Chicken Pop Corn" loading="lazy">
+                        <button class="quick-add" data-id="popcorn" aria-label="Add Chicken Pop Corn to cart">+</button>
+                    </div>
+                    <div class="menu-card-info">
+                        <h3 class="menu-card-name">Chicken Pop Corn</h3>
+                        <p class="menu-card-desc">Bite-sized crispy chicken pieces — crunchy on the outside, tender inside.</p>
+                        <div class="menu-card-footer">
+                            <p class="menu-card-price"><span class="currency">₹</span>129</p>
+                            <button class="add-to-cart-btn" data-id="popcorn">
+                                <span class="icon">+</span> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ===== CART OVERLAY ===== -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <!-- ===== CART PANEL ===== -->
+    <div class="cart-panel" id="cartPanel">
+        <div class="cart-header">
+            <h2 class="cart-header-title">Your <span>Cart</span></h2>
+            <button class="cart-close" id="cartClose" aria-label="Close cart">✕</button>
+        </div>
+
+        <div class="cart-items" id="cartItems">
+            <!-- Dynamically populated by JS -->
+        </div>
+
+        <div class="cart-footer" id="cartFooter" style="display: none;">
+            <div class="cart-summary">
+                <div class="cart-summary-row">
+                    <span>Items</span>
+                    <span id="cartItemCount">0</span>
+                </div>
+                <div class="cart-summary-row total">
+                    <span>Total</span>
+                    <span class="amount" id="cartTotal">₹0</span>
+                </div>
+            </div>
+
+            <div class="cart-customer">
+                <input type="text" class="cart-input" id="customerName" placeholder="Your Name" maxlength="50">
+                <input type="text" class="cart-input" id="customerAddress" placeholder="Delivery Address (optional)" maxlength="200">
+            </div>
+
+            <button class="whatsapp-btn" id="whatsappBtn">
+                <span class="wa-icon">📱</span>
+                Book via WhatsApp
+            </button>
+        </div>
+    </div>
+
+    <!-- ===== FLOATING CART BUTTON (Mobile) ===== -->
+    <button class="floating-cart" id="floatingCart" aria-label="Open cart">
+        🛒
+        <span class="cart-badge" id="floatingBadge">0</span>
+    </button>
+
+    <!-- ===== TOAST NOTIFICATION ===== -->
+    <div class="toast" id="toast">
+        <span class="toast-icon">✓</span>
+        <span id="toastText">Added to cart!</span>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <div class="logo-icon">
+                            <img src="images/bb_logo.png" alt="Brownie Bunch Logo" class="logo-img">
+                        </div>
+                        <div class="logo-text">
+                            <span class="brand">Brownie Bunch</span>
+                            <span class="tagline">Crafted • Indulged • Repeat</span>
+                        </div>
+                    </div>
+                    <p class="tagline-text">"Every bite is a moment made with love" ♡</p>
+                    <p>Premium handmade brownies crafted with the finest Belgian chocolate. We believe in quality, freshness, and the magic of chocolate.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <a href="tel:+918143994885" class="footer-contact-item">
+                        <span class="icon">📞</span>
+                        <span>81439 94885</span>
+                    </a>
+                    <a href="https://wa.me/918143994885" target="_blank" rel="noopener" class="footer-contact-item">
+                        <span class="icon">💬</span>
+                        <span>WhatsApp Us</span>
+                    </a>
+                    <a href="https://instagram.com/brownie_bunch__" target="_blank" rel="noopener" class="footer-contact-item">
+                        <span class="icon">📸</span>
+                        <span>@brownie_bunch__</span>
+                    </a>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Why Choose Us</h4>
+                    <div class="footer-hours-item">
+                        <span>🍫</span>
+                        <span>Premium Belgian Chocolate</span>
+                    </div>
+                    <div class="footer-hours-item">
+                        <span>🧁</span>
+                        <span>Freshly Baked Daily</span>
+                    </div>
+                    <div class="footer-hours-item">
+                        <span>❤️</span>
+                        <span>Handmade with Love</span>
+                    </div>
+                    <div class="footer-hours-item">
+                        <span>⭐</span>
+                        <span>Quality You Can Trust</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-divider"></div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Brownie Bunch. All rights reserved.</p>
+                <p class="footer-love">Made with <span class="heart">♥</span> and lots of chocolate</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
